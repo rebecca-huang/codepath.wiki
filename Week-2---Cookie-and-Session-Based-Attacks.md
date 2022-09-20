@@ -10,3 +10,6 @@ Change csrf token to admin
 
 2.02
 <img width="959" alt="image" src="https://user-images.githubusercontent.com/93448750/191109210-88888f93-1a4e-494b-a047-5b9621f24305.png">
+
+session 1
+<img width="933" alt="image" src="https://user-images.githubusercontent.com/93448750/191381347-8bea8346-eaef-4050-b0b1-3c0b523a1a9a.png">
