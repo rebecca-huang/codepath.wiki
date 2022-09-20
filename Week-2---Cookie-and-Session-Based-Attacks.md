@@ -1,6 +1,6 @@
 A Cross-Site Request Forgery attack tricks an authenticated user to send unwanted requests. 
 
-````test````
+
  *2.01 - Cote d'Ivoire - CSRF 1*
 
 **Prompt**: I need to update the info...but who am I updating it as?
