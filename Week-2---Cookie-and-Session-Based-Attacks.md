@@ -1,6 +1,6 @@
-**2.01 - Cote d'Ivoire - CSRF 1**
+*2.01 - Cote d'Ivoire - CSRF 1*
 
-*Prompt* I need to update the info...but who am I updating it as?
+**Prompt** I need to update the info...but who am I updating it as?
 
 Change csrf token to admin
 <img width="871" alt="image" src="https://user-images.githubusercontent.com/93448750/190918185-a608af32-c45f-4299-9016-aee195aba144.png">
